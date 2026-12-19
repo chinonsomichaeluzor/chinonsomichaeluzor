@@ -10,7 +10,7 @@ Curiosity drives much of what I do. These days, that often means writing Python 
 
 ## 📂 Featured projects
 
-- **NYC's Hidden Rat Hotspots** — Explores how New York City allocates rat inspectors and whether a data-driven approach combining detection rates and proactive inspections could improve resource allocation.
+- **[NYC's Hidden Rat Hotspots](https://github.com/chinonsomichaeluzor/nyc-rat-hotspots)** — Evaluating NYC's rat inspection priorities using Python, spatial analysis and interactive Tableau dashboards. (UBC Sauder MBAN course project)
 
 - **Decoding Corporate Strategy: NLP & Financial Analysis of the Apparel Industry** — Uses financial data from 133 apparel firms, NLP and corporate filings to explore shifts in business priorities, identify text-based peers and benchmark Lululemon's financial performance.
   
