@@ -30,7 +30,7 @@ I enjoy working at the intersection of business, creativity, technology and data
 
 ## 🛠️ Tools
 
-Python · pandas · R · SQL · Excel · Gurobi · Jupyter
+Python · pandas · SQL · Tableau · Excel · Jupyter
 
 ## 📫 Connect
 
