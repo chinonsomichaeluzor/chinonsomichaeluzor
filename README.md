@@ -10,9 +10,9 @@ Curiosity drives much of what I do. These days, that often means writing Python 
 
 ## 📂 Featured projects
 
-- **[NYC's Hidden Rat Hotspots](https://github.com/chinonsomichaeluzor/nyc-rat-hotspots)** — Evaluating NYC's rat inspection priorities using Python, spatial analysis and interactive Tableau dashboards. (UBC Sauder MBAN course project)
+- **[NYC's Hidden Rat Hotspots](https://github.com/chinonsomichaeluzor/nyc-rat-hotspots)** — Evaluating NYC's rat inspection priorities using Python, spatial analysis and interactive Tableau dashboards. (UBC Sauder MBAN course project).
 
-- **[Decoding Corporate Strategy: NLP & Financial Analysis of the Apparel Industry](https://github.com/chinonsomichaeluzor/apparel-industry-nlp)** — Uses Python, TF-IDF and Word2Vec to analyze corporate disclosures and benchmark Lululemon's financial performance. (UBC Sauder MBAN course project)
+- **[Decoding Corporate Strategy: NLP & Financial Analysis of the Apparel Industry](https://github.com/chinonsomichaeluzor/apparel-industry-nlp)** — Uses Python, TF-IDF and Word2Vec to analyze corporate disclosures and benchmark Lululemon's financial performance. (UBC Sauder MBAN course project).
   
 ## 🔍 What I'm working on
 
